@@ -1,4 +1,159 @@
-This is a new [**React Native**](https://reactnative.dev) project, bootstrapped using [`@react-native-community/cli`](https://github.com/react-native-community/cli).
+# 🧳 Tourist App - React Native
+
+A comprehensive travel companion app built with React Native, featuring itinerary planning, expense tracking, place discovery, travel buddy connections, and offline-first architecture.
+
+![React Native](https://img.shields.io/badge/React%20Native-0.80.2-blue.svg)
+![Firebase](https://img.shields.io/badge/Firebase-Auth-orange.svg)
+![SQLite](https://img.shields.io/badge/SQLite-Storage-green.svg)
+![Zustand](https://img.shields.io/badge/Zustand-State%20Management-purple.svg)
+
+## 🚀 Quick Start
+
+### Demo Login
+- **Email**: `demo@touristapp.com`
+- **Password**: `demo123`
+
+### Installation
+
+```bash
+# Clone the repository
+git clone https://github.com/YOUR_USERNAME/TouristApp.git
+cd TouristApp
+
+# Install dependencies
+npm install
+
+# For iOS
+cd ios && pod install && cd ..
+
+# Run the app
+npm run android  # For Android
+npm run ios      # For iOS
+```
+
+## ✨ Features
+
+### 🔐 **Authentication**
+- Firebase Authentication
+- Demo login for testing
+- JWT token management
+- Secure session handling
+
+### 🗺️ **Itinerary Management**
+- Create and manage travel plans
+- Day-wise activity planning
+- Offline storage with SQLite
+- Search and filter functionality
+
+### 💰 **Expense Tracking**
+- Add expenses with categories
+- Budget analytics with charts
+- Real-time budget monitoring
+- Expense categorization
+
+### 📍 **Places & Maps**
+- Google Maps integration
+- Place discovery and reviews
+- Bookmark favorite locations
+- Location-based services
+
+### 👥 **Travel Buddies**
+- Connect with fellow travelers
+- Real-time chat functionality
+- Profile management
+- Travel companion matching
+
+### ⚙️ **Settings & Profile**
+- User profile customization
+- App preferences
+- Notification controls
+- Privacy settings
+
+### 📱 **Offline Support**
+- SQLite database for offline data
+- Sync status tracking
+- Offline-first architecture
+- Background data synchronization
+
+## 🛠️ Tech Stack
+
+- **Framework**: React Native 0.80.2
+- **Navigation**: React Navigation 6.x
+- **State Management**: Zustand
+- **Database**: SQLite (react-native-sqlite-storage)
+- **Authentication**: Firebase Auth
+- **Maps**: React Native Maps (Google Maps)
+- **Icons**: React Native Vector Icons
+- **Charts**: React Native Chart Kit
+- **Local Storage**: AsyncStorage
+
+## 📁 Project Structure
+
+```
+src/
+├── modules/              # Feature modules
+│   ├── auth/            # Authentication screens
+│   ├── itinerary/       # Travel planning
+│   ├── expenses/        # Expense tracking
+│   ├── places/          # Places and maps
+│   ├── buddies/         # Travel companions
+│   ├── profile/         # User profile
+│   ├── settings/        # App settings
+│   ├── notifications/   # Notifications
+│   └── offline/         # Offline data management
+├── store/               # Zustand state stores
+│   ├── authStore.js
+│   ├── itineraryStore.js
+│   ├── expenseStore.js
+│   └── ...
+├── services/            # Business logic
+│   ├── LocationService.js
+│   └── OfflineStorageService.js
+├── navigation/          # Navigation setup
+│   └── AppNavigator.js
+└── components/          # Reusable components
+```
+
+## 📱 Demo Features
+
+The app includes comprehensive demo data:
+
+- ✅ Sample itineraries with destinations
+- ✅ Mock expense data with categories  
+- ✅ Example places and bookmarks
+- ✅ Dummy travel buddy profiles
+- ✅ Chat message simulations
+
+## 🔧 Configuration
+
+### Firebase Setup (Optional for Demo)
+
+1. Create a Firebase project
+2. Download `google-services.json` → `android/app/`
+3. Download `GoogleService-Info.plist` → `ios/TouristApp/`
+4. Update `authStore.js` to remove demo credentials
+
+### Google Maps API (Optional)
+
+1. Get API key from Google Cloud Console
+2. Add to `android/app/src/main/AndroidManifest.xml`
+3. Add to `ios/TouristApp/Info.plist`
+
+## 🤝 Contributing
+
+1. Fork the repository
+2. Create a feature branch (`git checkout -b feature/amazing-feature`)
+3. Commit your changes (`git commit -m 'Add amazing feature'`)
+4. Push to the branch (`git push origin feature/amazing-feature`)
+5. Open a Pull Request
+
+## 📝 License
+
+This project is licensed under the MIT License.
+
+---
+
+**Happy Traveling! 🌍✈️**
 
 # Getting Started
 
