@@ -17,7 +17,7 @@ A comprehensive travel companion app built with React Native, featuring itinerar
 
 ```bash
 # Clone the repository
-git clone https://github.com/YOUR_USERNAME/TouristApp.git
+git clone https://github.com/mdani25/TouristApp.git
 cd TouristApp
 
 # Install dependencies
